@@ -1,0 +1,57 @@
+.form-page {
+  font-family: system-ui;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+  resize: none;
+}
+
+.button-row {
+  display: flex;
+  gap: 1.2rem;
+  margin: 1.7rem 0rem 1.2rem 0rem;
+}
+
+.publish-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #2c7be5;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.draft-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #333;
+  color: white;
+  border-color: #333;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.publish-btn:hover {
+  background: #1a68d1;
+}
+
+.draft-btn:hover {
+  background: #5a6268;
+}

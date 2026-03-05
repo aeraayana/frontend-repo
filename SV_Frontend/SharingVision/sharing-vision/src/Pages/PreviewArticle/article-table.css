@@ -1,0 +1,24 @@
+.table-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+.card {
+    padding: 1rem;
+    border-radius: 22px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    margin-bottom: 1rem;
+}
+
+.edit-btn {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    filter: brightness(0); /* makes icon black */
+}
+
+.delete-btn {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    filter: invert(18%) sepia(93%) saturate(7433%) hue-rotate(358deg) brightness(94%) contrast(118%);
+}
